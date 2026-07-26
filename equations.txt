@@ -21,7 +21,7 @@
 "ThighLength"= 150
 "KneeLength" =80
 "HipBore"=27
-"ThighThickness"=10
+"ThighThickness"=6
 "MaxBending"=135
 "ShinLength"=120
 "BearingDiameter"= 10

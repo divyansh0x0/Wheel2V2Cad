@@ -3,6 +3,6 @@
 "Module" = 1
 "PressureAngle" = 20deg
 "GearWidth"=10
-"BearingDiameter" = 13
+"BearingDiameter" = 12.8
 "ShaftDiameter"= 6.5
 "BearingBore" = 4
