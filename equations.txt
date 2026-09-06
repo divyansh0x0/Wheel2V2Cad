@@ -14,17 +14,20 @@
 "FanThickness"= 10
 "FanHeight"=50
 "MotorShaftHole"=12
-"BearingBore"=10
+
 "MinShinWidth"= 20
 "ShinThickness"=10
-"PivotDistance"=30
-"ThighLength"= 150
-"KneeLength" =80
+
+"PivotDistance"=40
+"ThighLength"= 142
+"KneeLength" =105
+"ShinLength"=130
+
 "HipBore"=27
-"ThighThickness"=6
+"ThighThickness"=4
 "MaxBending"=135
-"ShinLength"=120
-"BearingDiameter"= 10
+"BearingBore"=8
+"BearingDiameter"= 22
 "CircuitLength"=50
 "ChessisInnerWidth"= "OuterWallThickness" * 2 + "MotorDriverLength" + "MotorDiameter" + "InnerWallThickness" * 3 + "CircuitLength"
 "ChessisHeight"= "BatteryHeight" + 10 + "InnerWallThickness" + "MotorDiameter" + 10 + "OuterWallThickness" * 2

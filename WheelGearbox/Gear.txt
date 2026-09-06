@@ -1,0 +1,8 @@
+﻿"PlanetTeeth" = 15
+"SunTeeth"= 15
+"Module" = 1.5
+"PressureAngle" = 20deg
+"GearWidth"=10
+"BearingDiameter" = 12.8
+"ShaftDiameter"= 5.9
+"BearingBore" = 4
